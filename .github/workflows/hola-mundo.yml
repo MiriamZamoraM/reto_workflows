@@ -16,7 +16,7 @@ jobs:
 
     - name: 👋 ¡Hola mundo DevOps!
       run: |
-        echo "¡Hola DevOps con Roxs! 🚀"
+        echo "¡Hola DevOps con Miriam! 🚀"
         date
         uname -a
 
